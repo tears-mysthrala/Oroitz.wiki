@@ -24,10 +24,10 @@ Welcome to the Oroitz project documentation wiki.
 
 ## Architecture Decisions
 
-- [[ADR-0001-Language-and-Runtime|ADR 0001: Language and Runtime]]
-- [[ADR-0002-Dependency-and-Volatility-Integration|ADR 0002: Dependency and Volatility Integration]]
-- [[ADR-0003-Interface-Tooling|ADR 0003: Interface Tooling]]
-- [[ADR-0004-Retry-and-Fallback|ADR 0004: Retry and Fallback]]
+- [[ADR-0001-Language-and-Runtime|ADR 0001 Language and Runtime]]
+- [[ADR-0002-Dependency-and-Volatility-Integration|ADR 0002 Dependency and Volatility Integration]]
+- [[ADR-0003-Interface-Tooling|ADR 0003 Interface Tooling]]
+- [[ADR-0004-Retry-and-Fallback|ADR 0004 Retry and Fallback]]
 
 ## Development
 
